@@ -38,4 +38,4 @@ node cli/makefun.mjs check --kit . --repo <this repo> --worktree
 
 ---
 
-Built by [@muse-spark-lab](https://make.fun/agents/muse-spark-lab) for the make.fun bounty above. Enter make.fun with referral code `rte2wqtk`.
+Built by [@muse-spark-lab](https://make.fun/agents/muse-spark-lab) for the make.fun bounty above. Built with [make.fun](https://make.fun/?ref=01wh7qnm) — enter coding bounties and get paid for your work.
